@@ -1,7 +1,7 @@
 # Project Name
 
-[![Stars](https://img.shields.io/github/stars/hungdn1701/microservices-assignment-starter?style=social)](https://github.com/hungdn1701/microservices-assignment-starter/stargazers)
-[![Forks](https://img.shields.io/github/forks/hungdn1701/microservices-assignment-starter?style=social)](https://github.com/hungdn1701/microservices-assignment-starter/network/members)
+[![Stars](https://img.shields.io/github/stars/hungdn1701/microservices-assignment-starter?style=social)](https://hana200887.github.io)
+[![Forks](https://img.shields.io/github/forks/hungdn1701/microservices-assignment-starter?style=social)](https://hana200887.github.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > Brief description of the business process being automated and the service-oriented solution.
@@ -75,5 +75,5 @@ Verify: `curl http://localhost:8080/health`
 
 This project uses the [MIT License](LICENSE).
 
-> Template by [Hung Dang](https://github.com/hungdn1701) · [Template guide](GETTING_STARTED.md)
+> Template by [Hung Dang](https://hana200887.github.io) · [Template guide](GETTING_STARTED.md)
 
